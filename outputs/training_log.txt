@@ -1,0 +1,23 @@
+[pretrain] epoch 20/100  CE loss=1.6920
+[pretrain] epoch 40/100  CE loss=1.3061
+[pretrain] epoch 60/100  CE loss=1.0870
+[pretrain] epoch 80/100  CE loss=0.9312
+[pretrain] epoch 100/100  CE loss=0.7954
+[PPO] target=EGFR episodes=120 batch=32 device=cpu
+[PPO] ep    1 | reward +0.2853 | valid 0.47 | QED 0.506 | SA 1.92 | pi_loss 0.0950
+[PPO] ep    2 | reward -0.2486 | valid 0.28 | QED 0.506 | SA 1.92 | pi_loss 0.6310
+[PPO] ep    3 | reward +0.1297 | valid 0.44 | QED 0.470 | SA 2.10 | pi_loss 0.2802
+[PPO] ep    4 | reward +0.1305 | valid 0.41 | QED 0.509 | SA 1.61 | pi_loss 0.1836
+[PPO] ep    5 | reward +0.4861 | valid 0.59 | QED 0.458 | SA 2.09 | pi_loss -0.0070
+[PPO] ep   10 | reward +0.8945 | valid 0.75 | QED 0.479 | SA 2.01 | pi_loss -0.6765
+[PPO] ep   20 | reward +1.4656 | valid 0.97 | QED 0.452 | SA 1.63 | pi_loss -1.2792
+[PPO] ep   30 | reward +1.5660 | valid 1.00 | QED 0.465 | SA 1.51 | pi_loss -1.8132
+[PPO] ep   40 | reward +1.5768 | valid 1.00 | QED 0.467 | SA 1.33 | pi_loss -1.8369
+[PPO] ep   50 | reward +1.4447 | valid 0.97 | QED 0.468 | SA 1.27 | pi_loss -1.6153
+[PPO] ep   60 | reward +1.5741 | valid 1.00 | QED 0.464 | SA 1.24 | pi_loss -1.8883
+[PPO] ep   70 | reward +1.4863 | valid 1.00 | QED 0.466 | SA 1.23 | pi_loss -1.6842
+[PPO] ep   80 | reward +1.5791 | valid 1.00 | QED 0.467 | SA 1.29 | pi_loss -1.8324
+[PPO] ep   90 | reward +1.4942 | valid 0.97 | QED 0.463 | SA 1.21 | pi_loss -1.6310
+[PPO] ep  100 | reward +1.5752 | valid 1.00 | QED 0.464 | SA 1.21 | pi_loss -1.6746
+[PPO] ep  110 | reward +1.5171 | valid 1.00 | QED 0.463 | SA 1.24 | pi_loss -1.7196
+[PPO] ep  120 | reward +1.5746 | valid 1.00 | QED 0.463 | SA 1.21 | pi_loss -1.7481
